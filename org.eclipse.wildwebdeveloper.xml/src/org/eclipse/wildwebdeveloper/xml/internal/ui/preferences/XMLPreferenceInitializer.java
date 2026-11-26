@@ -83,6 +83,7 @@ public class XMLPreferenceInitializer extends AbstractPreferenceInitializer {
 			STORE.setValue(XML_PREFERENCES_AUTO_INSERT_CLOSE_TAGS, STORE.getBoolean(oldKey));
 			STORE.setToDefault(oldKey);
 		}
+		STORE.setDefault(AssociateGrammarDialog.PREF_ENABLE_DOWNLOAD_PROMPT, MessageDialogWithToggle.PROMPT);
 
 		// Server settings
 		STORE.setDefault(XML_PREFERENCES_DOWNLOAD_EXTERNAL_RESOURCES.preferenceId, false);
