@@ -88,6 +88,10 @@ public class XMLPreferenceServerConstants {
 			"format/maxLineWidth");
 	public static final LemminxPreference XML_PREFERENCES_FORMAT_GRAMMAR_AWARE_FORMATTING = new LemminxPreference(
 			"format/grammarAwareFormatting");
+	public static final LemminxPreference XML_PREFERENCES_FORMAT_MIXED_CONTENT = new LemminxPreference(
+			"format/mixedContent");
+	public static final LemminxPreference XML_PREFERENCES_FORMAT_BLOCK_ELEMENTS = new LemminxPreference(
+			"format/blockElements");
 
 	// Format settings for Text content
 	public static final LemminxPreference XML_PREFERENCES_FORMAT_PRESERVED_NEW_LINES = new LemminxPreference(
@@ -152,6 +156,8 @@ public class XMLPreferenceServerConstants {
 			XML_PREFERENCES_FOLDING_INCLUDE_CLOSING_TAG_IN_FOLD, //
 			XML_PREFERENCES_FORMAT_MAX_LINE_WIDTH, //
 			XML_PREFERENCES_FORMAT_GRAMMAR_AWARE_FORMATTING, //
+			XML_PREFERENCES_FORMAT_MIXED_CONTENT, //
+			XML_PREFERENCES_FORMAT_BLOCK_ELEMENTS, //
 			XML_PREFERENCES_FORMAT_PRESERVED_NEW_LINES, //
 			XML_PREFERENCES_FORMAT_JOIN_CONTENT_LINES, //
 			XML_PREFERENCES_FORMAT_INSERT_FINAL_NEWLINE, //

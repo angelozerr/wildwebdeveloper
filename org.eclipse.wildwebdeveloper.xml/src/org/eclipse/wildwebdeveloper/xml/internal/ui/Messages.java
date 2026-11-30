@@ -20,7 +20,7 @@ public class Messages extends NLS {
 	public static String XMLPreferencePage_downloadExternalResources_enabled;
 	public static String XMLPreferencePage_autoInsert_autoClose;
 	public static String XMLPreferencePage_autoInsert_autoQuote;
-	
+
 	// --------- XML Catalog preference page
 	public static String XMLCatalogPreferencePage_Entries;
 	public static String XMLCatalogPreferencePage_Edit;
@@ -31,9 +31,24 @@ public class Messages extends NLS {
 	// --------- XML CodeMinings preference page
 	public static String XMLCodeMiningsPreferencePage_codeminings_enabled;
 
+	// --------- XML Formatting preference page - groups
+	public static String XMLFormattingPreferencePage_group_general;
+	public static String XMLFormattingPreferencePage_group_tagElements;
+	public static String XMLFormattingPreferencePage_group_attributes;
+	public static String XMLFormattingPreferencePage_group_textContent;
+	public static String XMLFormattingPreferencePage_group_whitespace;
+	public static String XMLFormattingPreferencePage_group_commentsCdata;
+
 	// --------- XML Formatting preference page
 	public static String XMLFormattingPreferencePage_format_maxLineWidth;
 	public static String XMLFormattingPreferencePage_format_grammarAwareFormatting;
+	public static String XMLFormattingPreferencePage_format_mixedContent;
+	public static String XMLFormattingPreferencePage_format_mixedContent_collapse;
+	public static String XMLFormattingPreferencePage_format_mixedContent_reflow;
+	public static String XMLFormattingPreferencePage_format_mixedContent_compact;
+	public static String XMLFormattingPreferencePage_format_blockElements;
+	public static String XMLFormattingPreferencePage_blockElements_dialogTitle;
+	public static String XMLFormattingPreferencePage_blockElements_dialogMessage;
 	public static String XMLFormattingPreferencePage_format_emptyElements;
 	public static String XMLFormattingPreferencePage_format_emptyElements_collapse;
 	public static String XMLFormattingPreferencePage_format_emptyElements_expand;
@@ -55,11 +70,14 @@ public class Messages extends NLS {
 	public static String XMLFormattingPreferencePage_format_trimFinalNewlines;
 	public static String XMLFormattingPreferencePage_format_trimTrailingWhitespace;
 	public static String XMLFormattingPreferencePage_format_preserveSpace;
+	public static String XMLFormattingPreferencePage_preserveSpace_dialogTitle;
+	public static String XMLFormattingPreferencePage_preserveSpace_dialogMessage;
 	public static String XMLFormattingPreferencePage_format_joinCommentLines;
 	public static String XMLFormattingPreferencePage_format_joinCDATALines;
 
-	public static String PreserveSpaceFieldEditor_inputDialog_description;
-	public static String PreserveSpaceFieldEditor_inputDialog_title;
+	// --------- Element names list editor
+	public static String ElementNamesFieldEditor_invalid;
+	public static String ElementNamesFieldEditor_duplicate;
 
 	// --------- XML Validation preference page
 	public static String XMLValidationPreferencePage_validation_enabled;

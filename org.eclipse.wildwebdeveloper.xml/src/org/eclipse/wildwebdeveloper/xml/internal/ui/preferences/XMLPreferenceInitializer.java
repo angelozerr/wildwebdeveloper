@@ -22,6 +22,8 @@ import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPrefer
 import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_ENFORCE_QUOTE_STYLE;
 import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_GRAMMAR_AWARE_FORMATTING;
 import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_INSERT_FINAL_NEWLINE;
+import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_MIXED_CONTENT;
+import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_BLOCK_ELEMENTS;
 import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_JOIN_CDATA_LINES;
 import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_JOIN_COMMENT_LINES;
 import static org.eclipse.wildwebdeveloper.xml.internal.ui.preferences.XMLPreferenceServerConstants.XML_PREFERENCES_FORMAT_JOIN_CONTENT_LINES;
@@ -92,6 +94,8 @@ public class XMLPreferenceInitializer extends AbstractPreferenceInitializer {
 
 		STORE.setDefault(XML_PREFERENCES_FORMAT_MAX_LINE_WIDTH.preferenceId, 80);
 		STORE.setDefault(XML_PREFERENCES_FORMAT_GRAMMAR_AWARE_FORMATTING.preferenceId, false);
+		STORE.setDefault(XML_PREFERENCES_FORMAT_MIXED_CONTENT.preferenceId, "ignore");
+		STORE.setDefault(XML_PREFERENCES_FORMAT_BLOCK_ELEMENTS.preferenceId, "");
 		STORE.setDefault(XML_PREFERENCES_FORMAT_PRESERVED_NEW_LINES.preferenceId, 2);
 		STORE.setDefault(XML_PREFERENCES_FORMAT_JOIN_CONTENT_LINES.preferenceId, false);
 		STORE.setDefault(XML_PREFERENCES_FORMAT_INSERT_FINAL_NEWLINE.preferenceId, false);
